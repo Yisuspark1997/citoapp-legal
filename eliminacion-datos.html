@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminación de Cuenta y Datos — CitoApp Access &amp; Control</title>
+  <meta name="description" content="Instrucciones oficiales para solicitar la eliminación de cuenta o datos personales en CitoApp Access & Control." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-row" href="index.html">
+        <img class="brand-logo" src="assets/logo.jpeg" alt="Logotipo de CitoApp" />
+        <div>
+          <p class="brand-title">CitoApp Access &amp; Control</p>
+          <p class="brand-subtitle">Solicitud de Eliminación de Cuenta y Datos Personales</p>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Navegación legal">
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html">Política de Privacidad</a>
+        <a href="eliminacion-datos.html" class="active">Eliminación de Datos</a>
+        <a href="terminos.html">Términos y Condiciones</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>Eliminación de Cuenta y Datos Personales</h1>
+      <div class="page-meta">
+        <span><strong>Aplicación:</strong> CitoApp Access &amp; Control (<code>com.ex.cito_app</code>)</span>
+        <span><strong>Canal oficial:</strong> <a href="mailto:privacidad@citoapp.co">privacidad@citoapp.co</a></span>
+        <span><strong>Marco legal:</strong> Ley 1581 de 2012 (Colombia)</span>
+      </div>
+
+      <p>
+        En <strong>CitoApp Access &amp; Control</strong> respetamos el derecho de todo titular a
+        solicitar la eliminación parcial o definitiva de sus datos personales y cuentas asociadas.
+      </p>
+
+      <h2>1. Cómo solicitar la eliminación</h2>
+      <h3>Opción A: Residentes, propietarios o visitantes de un conjunto residencial</h3>
+      <ol>
+        <li>
+          Comunícate con la <strong>administración de tu copropiedad</strong> (Responsable del
+          Tratamiento), quien cuenta con acceso directo desde el rol Administrador para suprimir tu
+          registro de residente y vehículos asociados.
+        </li>
+        <li>
+          Adicionalmente o si prefieres gestión directa, envía un correo electrónico a
+          <a href="mailto:privacidad@citoapp.co?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20-%20CitoApp">privacidad@citoapp.co</a>
+          con el asunto <strong>"Solicitud de eliminación de datos — CitoApp"</strong>, indicando:
+          <ul>
+            <li>Nombre completo del titular.</li>
+            <li>Nombre del conjunto residencial y unidad (casa, torre o apartamento).</li>
+            <li>Número telefónico o placa vehicular asociada (según aplique).</li>
+            <li>Indicación de si solicitas eliminación total o de registros específicos.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h3>Opción B: Administradores de copropiedad o cuentas de Consola Central</h3>
+      <ol>
+        <li>
+          Envía la solicitud desde el correo institucional registrado a
+          <a href="mailto:privacidad@citoapp.co?subject=Eliminaci%C3%B3n%20de%20cuenta%20-%20CitoApp">privacidad@citoapp.co</a>
+          indicando el nombre de la copropiedad y los puestos/cuentas a revocar o suprimir.
+        </li>
+        <li>
+          Los códigos de puesto (<code>OP-...</code> / <code>AD-...</code>) serán revocados de
+          inmediato y las sesiones activas quedarán invalidadas en todos los dispositivos.
+        </li>
+      </ol>
+
+      <h2>2. Qué datos se eliminan y cuáles pueden conservarse temporalmente</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tipo de dato</th>
+              <th>Acción al procesar la solicitud</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Perfil de residente, teléfono y vehículos</strong></td>
+              <td>Eliminación definitiva de la base de datos activa y depuración de caché local en terminales vinculadas.</td>
+            </tr>
+            <tr>
+              <td><strong>Credenciales y tokens de sesión</strong></td>
+              <td>Revocación y eliminación inmediata de códigos de acceso, sesiones JWT y suscripciones push de OneSignal.</td>
+            </tr>
+            <tr>
+              <td><strong>Fotografías de vehículos o evidencias operativas asociadas</strong></td>
+              <td>Eliminación definitiva de los enlaces y archivos correspondientes en almacenamiento multimedia (Cloudinary).</td>
+            </tr>
+            <tr>
+              <td><strong>Bitácora de auditoría, registros históricos de ingreso y PQRS legales</strong></td>
+              <td>Se eliminan una vez vencido el plazo mínimo de conservación por seguridad y trazabilidad legal (visitantes: 6–12 meses; auditoría y PQRS: 1–2 años), o se anonimizan cuando no exista obligación legal vigente de custodia.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Plazos de verificación y respuesta</h2>
+      <p>
+        Verificaremos la identidad del solicitante para proteger la información frente a solicitudes
+        no autorizadas y completaremos la eliminación dentro de un plazo máximo de
+        <strong>15 días hábiles</strong> contados desde la recepción de la solicitud completa,
+        notificando la confirmación por correo electrónico conforme a la Ley 1581 de 2012.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>¿Dudas adicionales?</strong> Consulta nuestra
+          <a href="privacidad.html">Política de Privacidad completa</a> o escríbenos a
+          <a href="mailto:privacidad@citoapp.co">privacidad@citoapp.co</a>.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 CitoApp Access &amp; Control S.A.S. ·
+    <a href="privacidad.html">Política de Privacidad</a> ·
+    <a href="terminos.html">Términos y Condiciones</a>
+  </footer>
+</body>
+</html>

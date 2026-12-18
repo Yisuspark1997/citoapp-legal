@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — CitoApp Access &amp; Control</title>
+  <meta name="description" content="Política de Privacidad, Confidencialidad y Tratamiento de Datos Personales (Ley 1581 de 2012) de la aplicación CitoApp Access & Control." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-row" href="index.html">
+        <img class="brand-logo" src="assets/logo.jpeg" alt="Logotipo de CitoApp" />
+        <div>
+          <p class="brand-title">CitoApp Access &amp; Control</p>
+          <p class="brand-subtitle">Política de Privacidad y Confidencialidad</p>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Navegación legal">
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html" class="active">Política de Privacidad</a>
+        <a href="eliminacion-datos.html">Eliminación de Datos</a>
+        <a href="terminos.html">Términos y Condiciones</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>Política de Privacidad y Tratamiento de Datos Personales</h1>
+      <div class="page-meta">
+        <span><strong>Aplicación:</strong> CitoApp Access &amp; Control (<code>com.ex.cito_app</code>)</span>
+        <span><strong>Versión legal:</strong> v1.0</span>
+        <span><strong>Última actualización:</strong> Diciembre 2026</span>
+      </div>
+
+      <div class="callout">
+        <p>
+          Esta Política de Privacidad aplica específicamente a la aplicación móvil
+          <strong>CitoApp Access &amp; Control</strong> (también publicada en Google Play como
+          <strong>Cito APP</strong>), operada por <strong>CitoApp Access &amp; Control S.A.S.</strong>
+          (domicilio: Bogotá D.C., Colombia). Aquí describimos con total transparencia qué datos
+          recopilamos, cómo los utilizamos, con qué proveedores tecnológicos se comparten y cómo
+          puedes ejercer tus derechos de acceso, rectificación y eliminación.
+        </p>
+      </div>
+
+      <h2>1. Responsable y Encargado del Tratamiento</h2>
+      <ul>
+        <li>
+          <strong>Responsable del Tratamiento:</strong> La administración de cada copropiedad o
+          conjunto residencial que contrata y opera la plataforma actúa como Responsable del
+          Tratamiento de los datos personales de sus residentes, visitantes, vehículos y personal.
+        </li>
+        <li>
+          <strong>Encargado Tecnológico:</strong> <strong>CitoApp Access &amp; Control S.A.S.</strong>
+          actúa como Encargado del Tratamiento, proveyendo la infraestructura tecnológica de
+          citofonía virtual, control de acceso, paquetería y bitácora bajo las instrucciones de
+          cada copropiedad y en cumplimiento de la <strong>Ley 1581 de 2012 (Habeas Data — Colombia)</strong>
+          y las políticas de Datos de Usuario de Google Play.
+        </li>
+        <li>
+          <strong>Contacto de Privacidad (ARCO):</strong>
+          <a href="mailto:privacidad@citoapp.co">privacidad@citoapp.co</a> ·
+          <strong>Soporte técnico:</strong>
+          <a href="mailto:soporte@citoapp.co">soporte@citoapp.co</a>
+        </li>
+      </ul>
+
+      <h2>2. Qué datos recopilamos y con qué finalidad</h2>
+      <p>
+        Bajo el principio de minimización, CitoApp recopila únicamente la información estrictamente
+        necesaria para la seguridad física, citofonía virtual, correspondencia y administración
+        operativa de las copropiedades:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Categoría de dato</th>
+              <th>Datos específicos</th>
+              <th>Finalidad principal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Credenciales y sesión de terminal</strong></td>
+              <td>Códigos de puesto por rol (<code>OP-...</code>, <code>AD-...</code>), correo electrónico del Super Administrador y tokens de sesión JWT cifrados.</td>
+              <td>Autenticación, control de acceso basado en roles (RBAC), aislamiento multi-conjunto y prevención de fuerza bruta.</td>
+            </tr>
+            <tr>
+              <td><strong>Directorio de residentes</strong></td>
+              <td>Nombre, unidad residencial (casa, torre o apartamento) y número telefónico de contacto (con soporte de enmascaramiento visual <code>••••••4567</code>).</td>
+              <td>Citofonía virtual, confirmación de visitantes, avisos de correspondencia y llamadas SIM de contingencia.</td>
+            </tr>
+            <tr>
+              <td><strong>Control de visitantes</strong></td>
+              <td>Nombre completo, número de documento de identidad (cédula), unidad destino, medio de ingreso, placa (si aplica), persona que autoriza, fecha/hora de ingreso y salida.</td>
+              <td>Registro de acceso peatonal y vehicular exigido por los protocolos de seguridad residencial.</td>
+            </tr>
+            <tr>
+              <td><strong>Control vehicular</strong></td>
+              <td>Placa, tipo de vehículo, marca, color, unidad asignada y fotografía opcional del vehículo.</td>
+              <td>Identificación de vehículos autorizados en parqueaderos y portería.</td>
+            </tr>
+            <tr>
+              <td><strong>Correspondencia y paquetería</strong></td>
+              <td>Fotografías de paquetes o entregas capturadas desde cámara (hasta 3 por registro), unidad destinataria, persona que recibe y fecha/hora de entrega.</td>
+              <td>Notificar al residente la llegada de correspondencia y conservar trazabilidad de entrega.</td>
+            </tr>
+            <tr>
+              <td><strong>Comunicaciones de citofonía (Chats)</strong></td>
+              <td>Mensajes operativos enviados y recibidos entre la portería y residentes mediante WhatsApp Cloud API, junto con adjuntos multimedia operativos.</td>
+              <td>Comunicación bidireccional en tiempo real para autorizar ingresos y entregas.</td>
+            </tr>
+            <tr>
+              <td><strong>Operación, turnos, PQRS y auditoría</strong></td>
+              <td>Nombre del guarda en turno, registros cronológicos de bitácora de auditoría y solicitudes de soporte/PQRS (con datos de contacto de quien reporta).</td>
+              <td>Trazabilidad administrativa, continuidad del servicio y atención de soporte técnico o recuperación de códigos.</td>
+            </tr>
+            <tr>
+              <td><strong>Identificadores técnicos del dispositivo</strong></td>
+              <td>Identificador de suscripción push de OneSignal y etiquetas técnicas de conjunto/puesto (<code>conjunto_id</code>, <code>puesto</code>, <code>role</code>).</td>
+              <td>Enrutar alertas en tiempo real únicamente a las terminales autorizadas de la copropiedad correspondiente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Permisos del dispositivo Android y uso en el terminal</h2>
+      <p>
+        CitoApp solicita únicamente los permisos necesarios para su operación diaria y nunca accede
+        a información del dispositivo fuera de las acciones iniciadas por el usuario:
+      </p>
+      <ul>
+        <li>
+          <strong>Cámara (<code>CAMERA</code>):</strong> se utiliza exclusivamente cuando el guarda
+          o administrador captura evidencias fotográficas de paquetes, vehículos o adjuntos
+          operativos del chat.
+        </li>
+        <li>
+          <strong>Llamadas telefónicas (<code>CALL_PHONE</code>):</strong> se utiliza únicamente
+          para realizar llamadas de contingencia por red celular (SIM) a residentes cuando se
+          selecciona llamar desde la ficha o marcar a líneas oficiales de emergencia (123, 165, 119,
+          132, 141, 155) previa confirmación.
+        </li>
+        <li>
+          <strong>Notificaciones (<code>POST_NOTIFICATIONS</code>):</strong> permite alertar a la
+          portería o consola sobre nuevos mensajes de residentes, visitantes o solicitudes PQRS.
+          Las notificaciones push permanecen bloqueadas hasta contar con autorización expresa.
+        </li>
+        <li>
+          <strong>Red, vibración y continuidad (<code>INTERNET</code>, <code>VIBRATE</code>,
+          <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> sincronización
+          segura con el servidor, respuesta háptica opcional y recepción fiable de alertas.
+        </li>
+      </ul>
+      <p>
+        <strong>Datos que NO recopilamos:</strong> CitoApp NO accede a la ubicación GPS del
+        dispositivo, NO lee la agenda de contactos del teléfono, NO graba audio en segundo plano,
+        NO utiliza cookies publicitarias, NO incorpora SDKs de publicidad ni analítica comercial, y
+        NO vende ni cede datos personales a terceros con fines de marketing.
+      </p>
+
+      <h2>4. Terceros y subencargados con los que se comparten datos</h2>
+      <p>
+        Para prestar las funcionalidades esenciales de la aplicación, CitoApp comparte los datos
+        estrictamente necesarios con los siguientes proveedores de infraestructura (subencargados),
+        siempre bajo cifrado en tránsito (TLS/HTTPS) y acuerdos de confidencialidad:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Proveedor / Subencargado</th>
+              <th>Función en CitoApp</th>
+              <th>Datos procesados</th>
+              <th>Política del proveedor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Supabase Inc.</strong></td>
+              <td>Base de datos PostgreSQL multi-conjunto con aislamiento RLS, autenticación JWT, Realtime y Edge Functions.</td>
+              <td>Registros de conjuntos, puestos, residentes, visitantes, vehículos, paquetes, chats, turnos, PQRS y bitácora.</td>
+              <td><a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">supabase.com/privacy</a></td>
+            </tr>
+            <tr>
+              <td><strong>Cloudinary Ltd.</strong></td>
+              <td>Almacenamiento seguro y entrega CDN de evidencia fotográfica operativa.</td>
+              <td>Imágenes de paquetes, vehículos y adjuntos fotográficos de citofonía.</td>
+              <td><a href="https://cloudinary.com/privacy" target="_blank" rel="noopener noreferrer">cloudinary.com/privacy</a></td>
+            </tr>
+            <tr>
+              <td><strong>Meta Platforms, Inc.</strong> (WhatsApp Cloud API)</td>
+              <td>Canal de mensajería bidireccional de citofonía y avisos de correspondencia.</td>
+              <td>Número telefónico del residente y contenido de mensajes/avisos operativos.</td>
+              <td><a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">whatsapp.com/legal/privacy-policy</a></td>
+            </tr>
+            <tr>
+              <td><strong>OneSignal, Inc.</strong></td>
+              <td>Entrega de notificaciones push segmentadas por conjunto y rol.</td>
+              <td>Token de dispositivo push, etiquetas técnicas de conjunto/puesto y texto de notificación operativa sin PII innecesaria.</td>
+              <td><a href="https://onesignal.com/privacy_policy" target="_blank" rel="noopener noreferrer">onesignal.com/privacy_policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5. Seguridad, almacenamiento local offline y protección de datos</h2>
+      <ul>
+        <li>
+          <strong>Cifrado en tránsito:</strong> todas las comunicaciones entre la aplicación y los
+          servidores utilizan HTTPS/TLS (<code>usesCleartextTraffic="false"</code> en Android).
+        </li>
+        <li>
+          <strong>Aislamiento multi-conjunto (RLS):</strong> cada consulta, escritura y suscripción
+          en tiempo real se restringe al identificador del conjunto (<code>conjunto_id</code>)
+          mediante políticas Row Level Security en PostgreSQL y bloqueo de accesos anónimos.
+        </li>
+        <li>
+          <strong>Custodia en el dispositivo:</strong> los tokens de sesión se almacenan en
+          almacenamiento cifrado del sistema operativo (<code>FlutterSecureStorage</code>) y la
+          copia de seguridad automática de Android está desactivada (<code>allowBackup="false"</code>).
+          Para continuidad offline, la app mantiene caché local aislada por conjunto y cola de
+          sincronización que se depuran al cambiar de sede o cerrar sesión.
+        </li>
+        <li>
+          <strong>Enmascaramiento visual:</strong> los teléfonos de residentes pueden mostrarse
+          enmascarados en pantalla para evitar exposición visual no autorizada en portería.
+        </li>
+      </ul>
+
+      <h2>6. Plazos de retención de datos</h2>
+      <p>
+        Los datos se conservan únicamente durante el tiempo necesario para la operación, seguridad
+        y cumplimiento legal de cada copropiedad:
+      </p>
+      <ul>
+        <li><strong>Residentes y vehículos:</strong> mientras permanezca vigente el vínculo con la copropiedad; se actualizan o suprimen al desvincularse.</li>
+        <li><strong>Registros de visitantes:</strong> entre <strong>6 y 12 meses</strong> según el reglamento interno de la copropiedad.</li>
+        <li><strong>Chats operativos y fotografías de portería (paquetería y evidencias):</strong> entre <strong>90 y 180 días</strong>.</li>
+        <li><strong>Bitácora de auditoría, turnos de guarda y reportes PQRS:</strong> entre <strong>1 y 2 años</strong> para trazabilidad administrativa y soporte legal.</li>
+        <li><strong>Sistemas de videovigilancia (CCTV) de la copropiedad:</strong> entre <strong>30 y 60 días</strong> conforme a las guías de la Superintendencia de Industria y Comercio (SIC).</li>
+      </ul>
+
+      <h2>7. Privacidad de niños, niñas y adolescentes</h2>
+      <p>
+        CitoApp Access &amp; Control es una herramienta operativa destinada exclusivamente a
+        personal adulto autorizado de vigilancia y administración de copropiedades; <strong>no está
+        dirigida a niños ni menores de 13 años</strong> y no ofrece registro directo para menores.
+      </p>
+      <p>
+        En cumplimiento de la <strong>Ley 1098 de 2006</strong> y el <strong>Artículo 7 de la Ley
+        1581 de 2012</strong>, cualquier registro excepcional de ingreso que involucre menores
+        acompañados requiere verificación y autorización expresa de sus padres, representantes
+        legales o acudientes, quedando prohibida la captura de fotografías o divulgación no
+        autorizada de su identidad.
+      </p>
+
+      <h2>8. Derechos del titular (ARCO) y eliminación de datos</h2>
+      <p>
+        Todo titular de datos personales tiene derecho a <strong>Conocer, Actualizar, Rectificar y
+        Solicitar la Supresión</strong> de su información, así como a revocar la autorización
+        otorgada, directamente ante la administración de su copropiedad o escribiendo a
+        <a href="mailto:privacidad@citoapp.co">privacidad@citoapp.co</a>.
+      </p>
+      <p>
+        Consulta el procedimiento detallado para solicitar la eliminación de tu cuenta o datos
+        personales en nuestra página dedicada:
+        <a href="eliminacion-datos.html">Solicitud de Eliminación de Cuenta y Datos</a>.
+      </p>
+
+      <h2>9. Cambios a esta Política de Privacidad</h2>
+      <p>
+        CitoApp Access &amp; Control S.A.S. podrá actualizar esta Política de Privacidad para
+        reflejar mejoras técnicas o cambios normativos. Toda actualización se publicará en esta
+        misma URL indicando la fecha y versión legal vigente, y cuando corresponda requerirá
+        nueva aceptación expresa dentro de la aplicación.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 CitoApp Access &amp; Control S.A.S. ·
+    <a href="eliminacion-datos.html">Eliminación de Datos</a> ·
+    <a href="terminos.html">Términos y Condiciones</a>
+  </footer>
+</body>
+</html>
